@@ -1,1 +1,2 @@
-I think more than 1 apple fell n Newton's head.
+In Newton's book he defines flexions
+
