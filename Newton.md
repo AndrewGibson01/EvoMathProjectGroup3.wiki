@@ -4,4 +4,6 @@ Newton's claim of him being the sole creator of Calculus and not Leibniz is his 
 
 ![image](https://github.com/AndrewGibson01/EvoMathProjectGroup3/assets/85027681/e52e0491-4b92-4a27-86f2-b91180d7702c)
 
-With this example taken from his book, Newton made a simple polynomial equation x<sup>3</sup> - ax<sup>2</sup> + axy - y^3
+The above image is example taken from Newton's Method of Fluxions. The example he gives is a simple polynomial equation 
+x<sup>3</sup> - ax<sup>2</sup> + axy - y^3
+He then does 
