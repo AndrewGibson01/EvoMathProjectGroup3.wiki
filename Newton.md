@@ -9,4 +9,4 @@ x<sup>3</sup> - ax<sup>2</sup> + axy - y<sup>3</sup>
 He then does an operation on each term that is much similar to how we would calculate the polynomial derivative of x today. He multiplies the term by the power of the x, then multiplied by ẋ then dived by x.
 
 <br>
-In the example Newton's answer is 3ẋx<sup>2</sup> - 2axẋ + aẋy - 0
+In the example Newton's answer is 3ẋx<sup>2</sup> - 2axẋ + aẋy. The only real difference between the modern solution and his is the inclusion of ẋ, which seemingly just denoted that it's a derivative.
