@@ -6,4 +6,4 @@ Newton's claim of him being the sole creator of Calculus and not Leibniz is his 
 
 The above image is example taken from Newton's Method of Fluxions. The example he gives is a simple polynomial equation: 
 x<sup>3</sup> - ax<sup>2</sup> + axy - y<sup>3</sup>
-He then does an operation on each term that is much similar to how we would calculate polynomial derivatives today.
+He then does an operation on each term that is much similar to how we would calculate the polynomial derivative of x today. He takes the power of the x
