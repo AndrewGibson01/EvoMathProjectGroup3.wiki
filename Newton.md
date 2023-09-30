@@ -1,4 +1,4 @@
-Newton's claim of him being the sole creator of Calculus and not Leibniz is his offprint [Method of Fluxions](https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en). This piece is seemingly the first evidence of derivates written in 1666. Although it was never released to the public until it was included in Newton's book Philosophiæ Naturalis Principia Mathematica
+Newton's claim of him being the sole creator of Calculus and not Leibniz is his offprint [Method of Fluxions](https://play.google.com/books/reader?id=WyQOAAAAQAAJ&pg=GBS.PA20&hl=en). This piece is seemingly the first evidence of derivates written in 1666. Although it was never released to the public until it was included in Newton's book [Philosophiæ Naturalis Principia Mathematica](https://assets.cambridge.org/97811070/20658/frontmatter/9781107020658_frontmatter.pdf)
 
  (published in 1736), in which a Fluxion is Newton's version of derivative.
 
